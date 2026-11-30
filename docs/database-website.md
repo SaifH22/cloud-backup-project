@@ -1,0 +1,1 @@
+- Created clinic_db database and patients table with dummy data on MariaDB.
