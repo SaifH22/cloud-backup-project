@@ -13,3 +13,6 @@ Project Plan: Secure Cloud Infrastructure with Backup
 - Test 1: Backup file appears in S3.
 - Test 2: Scheduled backup creates new files automatically.
 - Failure test: Dropped the patients table, then restored it from S3. Recovery time: (write the time).
+
+## Problems and solutions
+- (write any error you faced and how you fixed it)
