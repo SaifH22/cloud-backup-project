@@ -8,3 +8,8 @@ Project Plan: Secure Cloud Infrastructure with Backup
 - Scheduled the backup with cron.
 - Copied a backup to Alibaba Cloud OSS as a second cloud copy.
 - Created a CloudWatch alarm for CPU above 80%.
+
+## Tests
+- Test 1: Backup file appears in S3.
+- Test 2: Scheduled backup creates new files automatically.
+- Failure test: Dropped the patients table, then restored it from S3. Recovery time: (write the time).
