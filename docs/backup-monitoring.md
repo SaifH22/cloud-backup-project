@@ -1,6 +1,6 @@
 Project Plan: Secure Cloud Infrastructure with Backup
 
-# Backup and Monitoring (Dahoom)
+# Backup and Monitoring (ِAbdullrahman)
 ## Steps completed
 - Created a VPC, web-sg, and an EC2 instance.
 - Installed MariaDB and created clinic_db with dummy data.
