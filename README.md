@@ -31,3 +31,21 @@ Alibaba Cloud OSS was planned as a second cloud but could not be activated due t
    sudo dnf install -y mariadb105-server
    sudo systemctl start mariadb
    sudo systemctl enable mariadb
+
+
+   
+## 4. Create the database and dummy data
+CREATE DATABASE clinic_db;
+USE clinic_db;
+CREATE TABLE patients (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100), phone VARCHAR(20), visit_date DATE);
+INSERT INTO patients (name, phone, visit_date) VALUES ('Patient One','0500000001','2026-12-01'),('Patient Two','0500000002','2026-12-02'),('Patient Three','0500000003','2026-12-03');
+
+
+
+
+## 5. Install the web server and PHP, and create a read-only database user
+sudo dnf install -y httpd php8.2 php8.2-mysqlnd
+sudo systemctl start httpd
+sudo systemctl enable httpd
+CREATE USER 'clinic_user'@'localhost' IDENTIFIED BY '<password>';
+GRANT SELECT ON clinic_db.* TO 'clinic_user'@'localhost';
