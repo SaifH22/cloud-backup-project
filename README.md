@@ -27,7 +27,7 @@ Main components:
 |---|---|---|
 | Saif | VPC, security groups, EC2, MariaDB, PHP website | `docs/database-website.md` |
 | Faisal | Two web servers, Load Balancer, server failure test | `docs/network-vpc.md` |
-| Dahoom | S3 and Alibaba OSS backups, cron, CloudWatch, restore test | `docs/backup-monitoring.md` |
+| Abdullrahman aljaser | S3 and Alibaba OSS backups, cron, CloudWatch, restore test | `docs/backup-monitoring.md` |
 
 ## 4. Installation and Configuration (Saif's part)
 Each member works in their own AWS Academy Learner Lab (us-east-1).
