@@ -31,6 +31,11 @@ Alibaba Cloud OSS was planned as a second cloud but could not be activated due t
    sudo dnf install -y mariadb105-server
    sudo systemctl start mariadb
    sudo systemctl enable mariadb
+
+
+
+
+4.
 CREATE DATABASE clinic_db;
 USE clinic_db;
 CREATE TABLE patients (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100), phone VARCHAR(20), visit_date DATE);
