@@ -1,5 +1,4 @@
-- Created clinic_db database and patients table with dummy data on MariaDB.
-- 
-- Installed Apache and PHP, created a read-only DB user (SELECT only), and built a simple page that displays patients from clinic_db. Verified the site works via the instance's public IP.
-
-- Failure test: stopped Apache on clinic-web, confirmed the website became unreachable, then restarted it and confirmed recovery.
+CREATE DATABASE clinic_db;
+USE clinic_db;
+CREATE TABLE patients (id INT AUTO_INCREMENT PRIMARY KEY, name VARCHAR(100), phone VARCHAR(20), visit_date DATE);
+INSERT INTO patients (name, phone, visit_date) VALUES ('Patient One','0500000001','2026-12-01'),('Patient Two','0500000002','2026-12-02'),('Patient Three','0500000003','2026-12-03');
