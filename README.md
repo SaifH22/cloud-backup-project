@@ -47,5 +47,4 @@ INSERT INTO patients (name, phone, visit_date) VALUES ('Patient One','0500000001
 sudo dnf install -y httpd php8.2 php8.2-mysqlnd
 sudo systemctl start httpd
 sudo systemctl enable httpd
-CREATE USER 'clinic_user'@'localhost'IDENTIFIED BY '<password>'
-GRANT SELECT ON clinic_db.* TO 'clinic_user'@'localhost';
+sudo mysql -e "CREATE USER 'clinic_user'@'localhost' IDENTIFIED BY '<password>'; GRANT SELECT ON clinic_db.* TO 'clinic_user'@'localhost'; FLUSH PRIVILEGES;"
