@@ -29,9 +29,9 @@ Note: Alibaba Cloud OSS was planned as the second cloud, but the account was rej
 ## 3. Team Responsibilities
 | Member | Part | Documentation |
 |---|---|---|
-| Saif | VPC, security groups, EC2, MariaDB, PHP website, Apache failure test | `docs/database-website.md`, `docs/plan.md` |
-| Faisal | Two web servers, target group, Load Balancer | `docs/network-vpc.md` |
-| Dahoom | S3 backups, second-region copy, cron, restore test, CloudWatch | `docs/backup-monitoring.md` |
+| Saif Hamoud Alharbi| VPC, security groups, EC2, MariaDB, PHP website, Apache failure test | `docs/database-website.md`, `docs/plan.md` |
+|  Faisal Alsaqabi| Two web servers, target group, Load Balancer | `docs/network-vpc.md` |
+| Abdulrahman Aljasser | S3 backups, second-region copy, cron, restore test, CloudWatch | `docs/backup-monitoring.md` |
 
 ## 4. Installation and Configuration (Saif's part)
 Each member works in their own AWS Academy Learner Lab (us-east-1).
